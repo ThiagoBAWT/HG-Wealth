@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 172" width="400" height="172" role="img" aria-label="HG Wealth">
+  <g transform="translate(0 0)"><g stroke="#c9a84c" fill="none" stroke-linecap="round">
+    <path d="M118.8 41.2 A63 63 0 1 0 137 86" stroke-width="11"/>
+    <path d="M56 56 V116 M94 56 V116" stroke-width="11"/>
+    <path d="M56 86 C 74 70, 90 102, 112 90 C 120 85, 128 84.5, 137 85" stroke-width="9"/>
+  </g></g>
+  <g fill="#141210" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif">
+    <text x="176" y="100" font-size="94" font-weight="600" letter-spacing="4">HG</text>
+    <text x="180" y="144" font-size="29" font-weight="500" letter-spacing="12" opacity="0.82">WEALTH</text>
+  </g>
+</svg>
